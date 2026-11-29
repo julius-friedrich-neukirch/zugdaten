@@ -1,0 +1,683 @@
+2026-11-29 06:52:01,566 INFO Saved static timetable: gtfs_static_2026-11-29.zip (45 KB)
+2026-11-29 06:52:01,566 INFO Logging KTMB positions every 30s into /home/runner/work/zugdaten/zugdaten/run_output (Ctrl+C to stop)
+2026-11-29 06:52:02,456 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 06:52:32,003 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 06:53:02,788 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 06:53:32,083 INFO Feed unchanged since last poll, skipped
+2026-11-29 06:54:04,729 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 06:54:33,834 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 06:55:02,066 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 06:55:32,054 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 06:56:02,158 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 06:56:31,944 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 06:57:01,954 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 06:57:31,963 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 06:58:02,071 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 06:58:31,963 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 06:59:01,957 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 06:59:31,989 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:00:04,269 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:00:32,127 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:01:02,993 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:01:31,946 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:02:03,366 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:02:32,350 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:03:02,762 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:03:32,015 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:04:02,181 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:04:32,008 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:05:02,042 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:05:32,156 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:06:01,958 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:06:32,728 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:07:04,327 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:07:32,258 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:08:04,982 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:08:31,975 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:09:02,071 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:09:34,401 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:10:04,533 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:10:32,771 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:11:02,698 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:11:32,241 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:12:03,102 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:12:32,645 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:13:03,451 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:13:34,307 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:14:02,510 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:14:31,957 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:15:04,651 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:15:33,229 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:16:02,309 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:16:31,955 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:17:02,046 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 07:17:32,012 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:18:03,074 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:18:31,976 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:19:02,200 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:19:32,060 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:20:03,111 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:20:32,130 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:21:02,946 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:21:31,998 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:22:02,247 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:22:32,263 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:23:02,051 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:23:31,959 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:24:03,441 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:24:32,056 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:25:03,138 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:25:32,334 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:26:02,350 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:26:31,986 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:27:03,229 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:27:32,120 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:28:01,974 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:28:31,977 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:29:01,997 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:29:32,018 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:30:03,880 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:30:32,178 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:31:06,359 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:31:34,829 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:32:04,020 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:32:32,035 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:33:02,070 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:33:32,031 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:34:03,870 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:34:31,994 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:35:02,763 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:35:32,076 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:36:02,112 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:36:32,287 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:37:02,050 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:37:32,027 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:38:02,272 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:38:31,978 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:39:01,976 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:39:31,957 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:40:03,992 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:40:31,985 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:41:02,076 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:41:32,480 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:42:03,586 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:42:32,004 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:43:02,830 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:43:31,978 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:44:03,743 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:44:31,975 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:45:03,767 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:45:32,519 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:46:04,502 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:46:31,961 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:47:02,008 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:47:32,097 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:48:05,074 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:48:31,959 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:49:02,850 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:49:31,967 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:50:01,980 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:50:31,958 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:51:04,561 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:51:34,253 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:52:04,211 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:52:32,015 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:53:01,963 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:53:31,975 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:54:02,006 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:54:32,535 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:55:01,965 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:55:31,970 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 07:56:02,138 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:56:32,185 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:57:02,533 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 07:57:31,983 INFO Feed unchanged since last poll, skipped
+2026-11-29 07:58:02,030 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:58:32,105 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 07:59:02,586 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 07:59:32,040 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:00:06,207 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:00:31,970 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:01:03,909 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:01:32,029 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:02:02,029 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:02:31,989 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:03:03,099 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:03:32,053 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:04:02,080 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:04:31,977 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:05:04,588 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:05:32,334 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:06:03,759 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:06:32,093 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:07:02,839 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:07:31,979 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:08:02,136 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:08:31,987 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:09:02,318 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:09:32,054 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:10:03,818 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:10:31,984 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:11:02,155 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:11:31,999 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:12:02,643 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:12:31,965 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:13:05,425 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:13:34,417 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:14:03,117 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:14:32,391 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:15:03,360 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:15:31,990 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:16:02,257 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:16:31,992 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:17:02,011 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:17:32,392 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:18:02,924 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:18:32,159 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:19:02,038 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:19:31,976 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:20:02,135 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:20:32,053 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:21:01,985 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:21:31,984 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 08:22:02,042 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:22:32,026 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:23:02,020 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:23:32,016 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 08:24:02,985 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:24:32,327 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:25:02,039 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:25:32,123 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:26:02,055 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:26:32,025 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:27:02,034 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:27:32,006 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:28:02,419 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:28:32,002 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:29:02,304 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:29:32,039 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:30:03,974 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:30:31,984 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:31:02,077 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:31:32,004 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:32:02,087 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:32:32,433 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:33:02,061 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:33:32,896 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:34:03,528 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:34:32,160 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:35:02,746 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:35:32,932 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:36:03,520 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:36:31,996 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:37:02,090 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:37:31,982 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:38:02,001 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:38:31,979 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:39:02,920 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:39:32,041 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:40:03,835 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:40:32,049 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:41:03,028 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:41:32,061 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:42:02,033 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:42:32,018 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:43:02,042 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:43:31,999 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:44:02,011 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:44:31,988 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:45:03,338 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:45:32,094 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:46:02,106 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:46:31,979 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:47:02,070 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:47:32,378 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:48:02,830 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:48:31,986 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:49:02,559 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:49:32,077 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:50:04,407 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:50:32,863 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:51:04,011 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:51:31,986 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:52:01,986 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:52:32,392 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:53:04,656 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:53:32,480 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:54:02,743 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:54:32,032 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:55:03,618 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:55:31,991 INFO Feed unchanged since last poll, skipped
+2026-11-29 08:56:01,992 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:56:32,035 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:57:02,010 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:57:31,988 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:58:02,115 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:58:32,016 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 08:59:03,168 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 08:59:32,029 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:00:04,895 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:00:32,360 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:01:02,999 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 09:01:32,058 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:02:01,995 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:02:32,471 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:03:03,416 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 09:03:32,006 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:04:02,037 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:04:32,006 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:05:02,821 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 09:05:32,024 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:06:01,992 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:06:31,999 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:07:03,841 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 09:07:32,142 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:08:02,095 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:08:32,132 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:09:03,008 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 09:09:32,006 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:10:03,123 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:10:32,044 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:11:03,166 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 09:11:32,057 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:12:04,202 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:12:31,990 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:13:03,026 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 09:13:32,012 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:14:04,630 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:14:32,090 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:15:03,019 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 09:15:31,990 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:16:02,194 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:16:31,982 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:17:02,292 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:17:32,078 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 09:18:02,068 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:18:32,062 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:19:03,012 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 09:19:31,988 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:20:02,896 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:20:32,036 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:21:02,720 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 09:21:32,002 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:22:02,436 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:22:33,124 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:23:02,023 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:23:32,199 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 09:24:03,208 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:24:31,994 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:25:03,546 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:25:32,007 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:26:03,609 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 09:26:32,003 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:27:04,212 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:27:32,011 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:28:02,633 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 09:28:33,821 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:29:03,059 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:29:32,281 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:30:04,659 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 09:30:32,005 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:31:03,248 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:31:32,035 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:32:02,051 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 09:32:36,069 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:33:04,778 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:33:32,072 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:34:02,911 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 09:34:31,982 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:35:04,207 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:35:32,035 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:36:02,184 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 09:36:31,990 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:37:03,171 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:37:32,032 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:38:02,023 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 09:38:31,992 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:39:02,017 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:39:32,046 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:40:02,057 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 09:40:31,995 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:41:02,010 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:41:32,013 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:42:03,222 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 09:42:32,437 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:43:02,019 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:43:32,014 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:44:02,015 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 09:44:32,032 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:45:02,076 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:45:32,059 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:46:02,025 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 09:46:31,997 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:47:03,606 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:47:32,217 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:48:02,764 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 09:48:32,008 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:49:04,246 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:49:32,213 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:50:02,814 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 09:50:32,504 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:51:03,988 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:51:32,008 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:52:02,073 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 09:52:32,010 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:53:03,499 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:53:32,934 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:54:03,038 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 09:54:33,203 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:55:03,670 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:55:32,232 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:56:02,750 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 09:56:32,015 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:57:02,011 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:57:32,026 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:58:02,879 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 09:58:32,007 INFO Feed unchanged since last poll, skipped
+2026-11-29 09:59:03,013 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 09:59:32,017 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:00:08,033 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 10:00:32,263 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:01:02,350 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:01:32,219 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:02:02,693 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 10:02:31,997 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:03:02,142 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:03:32,027 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:04:02,299 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 10:04:32,003 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:05:03,706 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:05:32,577 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:06:02,644 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 10:06:32,018 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:07:03,463 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:07:32,060 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:08:02,013 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 10:08:32,031 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:09:02,064 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:09:32,058 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:10:02,068 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 10:10:32,036 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:11:02,022 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:11:32,026 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:12:02,506 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 10:12:32,021 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:13:02,447 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:13:32,063 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:14:03,160 INFO 9 trains in feed, 9 new rows -> positions_2026-11-29.csv
+2026-11-29 10:14:32,385 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:15:02,573 INFO 9 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:15:32,118 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:16:02,036 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:16:32,035 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:17:03,539 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:17:32,006 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:18:03,804 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:18:32,019 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:19:02,036 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:19:32,028 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:20:02,500 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:20:32,037 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:21:03,753 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:21:32,021 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:22:02,044 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:22:32,085 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:23:03,791 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:23:32,023 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:24:03,081 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:24:32,041 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:25:02,028 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:25:32,010 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:26:02,011 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:26:32,033 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:27:02,367 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:27:32,036 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:28:02,042 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:28:32,071 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:29:02,036 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:29:32,038 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:30:03,626 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:30:32,062 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:31:02,023 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:31:32,167 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:32:02,994 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:32:32,324 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:33:02,058 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:33:32,064 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:34:02,102 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:34:32,024 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:35:04,376 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:35:32,109 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:36:02,077 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:36:32,200 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:37:06,451 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:37:32,464 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:38:03,267 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:38:33,049 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:39:02,830 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:39:32,845 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:40:03,098 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:40:32,040 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:41:02,046 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:41:32,038 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:42:02,863 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:42:32,059 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:43:03,682 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:43:32,150 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:44:02,212 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:44:32,176 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:45:02,351 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:45:32,031 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:46:03,547 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:46:32,035 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:47:03,537 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:47:32,046 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:48:02,072 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:48:32,081 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:49:02,036 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:49:32,010 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:50:02,128 INFO 8 trains in feed, 8 new rows -> positions_2026-11-29.csv
+2026-11-29 10:50:32,073 INFO 8 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:51:03,384 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:51:32,015 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:52:02,963 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 10:52:32,380 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:53:02,017 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:53:32,295 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:54:03,108 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 10:54:32,116 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:55:03,400 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:55:32,305 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:56:05,117 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 10:56:32,113 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:57:03,670 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:57:32,015 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:58:03,036 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 10:58:32,054 INFO Feed unchanged since last poll, skipped
+2026-11-29 10:59:02,060 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 10:59:33,439 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:00:10,485 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 11:00:36,970 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:01:03,781 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:01:33,402 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:02:03,139 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 11:02:32,023 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:03:03,890 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:03:32,042 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:04:03,093 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 11:04:32,728 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:05:06,787 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:05:33,033 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:06:04,236 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 11:06:32,819 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:07:02,081 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:07:32,040 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:08:02,531 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 11:08:32,990 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:09:03,030 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:09:34,295 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:10:05,754 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 11:10:32,028 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:11:02,046 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:11:32,020 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:12:02,086 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:12:32,416 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 11:13:02,878 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:13:32,057 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:14:02,214 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:14:32,201 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 11:15:02,542 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:15:32,047 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:16:02,193 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:16:32,020 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 11:17:02,108 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:17:32,073 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:18:02,858 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 11:18:32,049 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:19:04,584 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:19:32,955 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:20:06,353 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 11:20:32,047 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:21:02,140 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:21:32,109 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:22:02,991 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 11:22:32,104 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:23:05,431 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:23:32,814 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:24:02,992 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 11:24:32,036 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:25:03,916 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:25:32,476 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:26:02,049 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:26:32,017 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 11:27:02,035 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:27:32,165 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:28:02,081 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:28:32,225 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 11:29:03,146 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:29:32,053 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:30:03,281 INFO 7 trains in feed, 7 new rows -> positions_2026-11-29.csv
+2026-11-29 11:30:32,060 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:31:02,057 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:31:32,087 INFO 7 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:32:02,095 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:32:32,103 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 11:33:03,164 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:33:32,061 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:34:03,173 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 11:34:32,034 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:35:03,310 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:35:32,051 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:36:02,241 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:36:32,024 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 11:37:02,961 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:37:32,092 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:38:03,238 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 11:38:32,061 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:39:03,267 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:39:32,055 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:40:03,620 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 11:40:32,424 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:41:03,197 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:41:32,040 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:42:02,143 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:42:32,837 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 11:43:04,255 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:43:32,044 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:44:02,039 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:44:32,036 INFO 5 trains in feed, 5 new rows -> positions_2026-11-29.csv
+2026-11-29 11:45:05,121 INFO 5 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:45:34,083 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:46:02,423 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:46:32,043 INFO 5 trains in feed, 5 new rows -> positions_2026-11-29.csv
+2026-11-29 11:47:02,086 INFO 5 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:47:32,051 INFO 5 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:48:02,234 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:48:32,042 INFO 5 trains in feed, 5 new rows -> positions_2026-11-29.csv
+2026-11-29 11:49:03,310 INFO 5 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:49:32,067 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:50:03,196 INFO 5 trains in feed, 5 new rows -> positions_2026-11-29.csv
+2026-11-29 11:50:32,127 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:51:02,724 INFO 5 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:51:32,051 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:52:02,862 INFO 5 trains in feed, 5 new rows -> positions_2026-11-29.csv
+2026-11-29 11:52:32,037 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:53:02,764 INFO 5 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:53:32,301 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:54:02,109 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:54:32,031 INFO 5 trains in feed, 5 new rows -> positions_2026-11-29.csv
+2026-11-29 11:55:04,179 INFO 5 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:55:32,058 INFO Feed unchanged since last poll, skipped
+2026-11-29 11:56:02,533 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:56:32,038 INFO 5 trains in feed, 5 new rows -> positions_2026-11-29.csv
+2026-11-29 11:57:02,135 INFO 5 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:57:32,034 INFO 5 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:58:02,742 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:58:32,075 INFO 5 trains in feed, 5 new rows -> positions_2026-11-29.csv
+2026-11-29 11:59:02,631 INFO 5 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 11:59:32,633 INFO 5 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:00:09,441 INFO 5 trains in feed, 5 new rows -> positions_2026-11-29.csv
+2026-11-29 12:00:32,071 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:01:02,464 INFO 5 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:01:32,757 INFO 5 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:02:02,433 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:02:32,112 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 12:03:03,302 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:03:32,789 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:04:02,960 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 12:04:33,461 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:05:07,526 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:05:32,069 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:06:04,772 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 12:06:32,596 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:07:02,444 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:07:32,524 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:08:02,431 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:08:32,487 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 12:09:03,764 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:09:32,598 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:10:04,619 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 12:10:32,056 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:11:03,196 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:11:32,745 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:12:02,666 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 12:12:32,047 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:13:02,573 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:13:32,041 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:14:03,737 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 12:14:32,117 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:15:02,732 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:15:32,096 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:16:03,142 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:16:32,138 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:17:02,092 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 12:17:32,078 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:18:02,221 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:18:32,111 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 12:19:02,328 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:19:32,060 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:20:03,647 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:20:32,134 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:21:03,763 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 12:21:32,463 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:22:02,125 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:22:32,051 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:23:02,116 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 12:23:32,486 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:24:02,825 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:24:32,238 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:25:04,122 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 12:25:32,525 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:26:02,501 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:26:32,061 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:27:04,469 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 12:27:35,080 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:28:05,653 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:28:32,074 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:29:02,994 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 12:29:32,056 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:30:06,734 INFO 0 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:30:32,235 INFO Feed unchanged since last poll, skipped
+2026-11-29 12:31:02,376 INFO 6 trains in feed, 6 new rows -> positions_2026-11-29.csv
+2026-11-29 12:31:33,115 INFO 6 trains in feed, 0 new rows -> positions_2026-11-29.csv
+2026-11-29 12:32:01,566 INFO Stopped.
