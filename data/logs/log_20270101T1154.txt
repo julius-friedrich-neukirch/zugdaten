@@ -1,0 +1,683 @@
+2027-01-01 06:14:01,782 INFO Saved static timetable: gtfs_static_2027-01-01.zip (85 KB)
+2027-01-01 06:14:01,783 INFO Logging KTMB positions every 30s into /home/runner/work/zugdaten/zugdaten/run_output (Ctrl+C to stop)
+2027-01-01 06:14:07,556 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 06:14:37,668 INFO 17 trains in feed, 12 new rows -> positions_2027-01-01.csv
+2027-01-01 06:15:08,951 INFO 15 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 06:15:37,608 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:16:06,569 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 06:16:32,254 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:17:05,164 INFO 16 trains in feed, 11 new rows -> positions_2027-01-01.csv
+2027-01-01 06:17:32,650 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:18:03,932 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 06:18:32,226 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:19:02,373 INFO 16 trains in feed, 11 new rows -> positions_2027-01-01.csv
+2027-01-01 06:19:32,897 INFO 14 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 06:20:13,249 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 06:20:38,366 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:21:04,041 INFO 14 trains in feed, 9 new rows -> positions_2027-01-01.csv
+2027-01-01 06:21:32,348 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:22:02,841 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 06:22:32,564 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:23:03,475 INFO 14 trains in feed, 9 new rows -> positions_2027-01-01.csv
+2027-01-01 06:23:32,287 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:24:03,111 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 06:24:32,198 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:25:02,552 INFO 16 trains in feed, 11 new rows -> positions_2027-01-01.csv
+2027-01-01 06:25:32,485 INFO 14 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 06:26:03,245 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 06:26:32,209 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:27:03,949 INFO 15 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 06:27:32,299 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:28:02,302 INFO 11 trains in feed, 11 new rows -> positions_2027-01-01.csv
+2027-01-01 06:28:33,219 INFO 15 trains in feed, 5 new rows -> positions_2027-01-01.csv
+2027-01-01 06:29:05,227 INFO 15 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 06:29:32,211 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:30:06,855 INFO 13 trains in feed, 13 new rows -> positions_2027-01-01.csv
+2027-01-01 06:30:36,807 INFO 16 trains in feed, 11 new rows -> positions_2027-01-01.csv
+2027-01-01 06:31:04,564 INFO 14 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 06:31:33,590 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:32:05,024 INFO 12 trains in feed, 12 new rows -> positions_2027-01-01.csv
+2027-01-01 06:32:35,997 INFO 16 trains in feed, 11 new rows -> positions_2027-01-01.csv
+2027-01-01 06:33:04,923 INFO 14 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 06:33:33,372 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:34:04,360 INFO 11 trains in feed, 11 new rows -> positions_2027-01-01.csv
+2027-01-01 06:34:32,251 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:35:06,786 INFO 11 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 06:35:39,709 INFO 10 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 06:36:07,420 INFO 14 trains in feed, 5 new rows -> positions_2027-01-01.csv
+2027-01-01 06:36:37,340 INFO 15 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 06:37:09,029 INFO 13 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 06:37:36,900 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:38:05,426 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 06:38:32,222 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:39:02,524 INFO 14 trains in feed, 9 new rows -> positions_2027-01-01.csv
+2027-01-01 06:39:32,336 INFO 14 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 06:40:05,656 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 06:40:32,927 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:41:03,611 INFO 14 trains in feed, 9 new rows -> positions_2027-01-01.csv
+2027-01-01 06:41:32,218 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:42:02,187 INFO 10 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 06:42:33,068 INFO 15 trains in feed, 5 new rows -> positions_2027-01-01.csv
+2027-01-01 06:43:06,344 INFO 14 trains in feed, 9 new rows -> positions_2027-01-01.csv
+2027-01-01 06:43:35,126 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:44:04,956 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 06:44:32,358 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:45:04,274 INFO 15 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 06:45:34,949 INFO 10 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 06:46:03,548 INFO 15 trains in feed, 5 new rows -> positions_2027-01-01.csv
+2027-01-01 06:46:34,899 INFO 15 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 06:47:04,232 INFO 15 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 06:47:32,504 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:48:03,560 INFO 13 trains in feed, 13 new rows -> positions_2027-01-01.csv
+2027-01-01 06:48:32,940 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:49:02,395 INFO 15 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 06:49:32,219 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:50:05,022 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 06:50:32,234 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:51:02,241 INFO 15 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 06:51:33,349 INFO 10 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 06:52:04,090 INFO 15 trains in feed, 5 new rows -> positions_2027-01-01.csv
+2027-01-01 06:52:32,245 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:53:03,375 INFO 14 trains in feed, 9 new rows -> positions_2027-01-01.csv
+2027-01-01 06:53:34,542 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:54:03,221 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 06:54:32,607 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:55:03,332 INFO 13 trains in feed, 8 new rows -> positions_2027-01-01.csv
+2027-01-01 06:55:33,774 INFO 10 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 06:56:03,060 INFO 13 trains in feed, 5 new rows -> positions_2027-01-01.csv
+2027-01-01 06:56:32,324 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:57:02,237 INFO 15 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 06:57:33,732 INFO 14 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 06:58:04,634 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 06:58:32,952 INFO Feed unchanged since last poll, skipped
+2027-01-01 06:59:02,610 INFO 13 trains in feed, 8 new rows -> positions_2027-01-01.csv
+2027-01-01 06:59:32,679 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:00:08,761 INFO 13 trains in feed, 13 new rows -> positions_2027-01-01.csv
+2027-01-01 07:00:43,353 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:01:11,155 INFO 13 trains in feed, 8 new rows -> positions_2027-01-01.csv
+2027-01-01 07:01:37,812 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:02:10,625 INFO 13 trains in feed, 13 new rows -> positions_2027-01-01.csv
+2027-01-01 07:02:37,589 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:03:09,659 INFO 13 trains in feed, 8 new rows -> positions_2027-01-01.csv
+2027-01-01 07:03:36,095 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:04:05,319 INFO 13 trains in feed, 13 new rows -> positions_2027-01-01.csv
+2027-01-01 07:04:32,266 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:05:02,435 INFO 14 trains in feed, 9 new rows -> positions_2027-01-01.csv
+2027-01-01 07:05:32,242 INFO 13 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 07:06:03,171 INFO 11 trains in feed, 11 new rows -> positions_2027-01-01.csv
+2027-01-01 07:06:32,613 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:07:03,844 INFO 12 trains in feed, 7 new rows -> positions_2027-01-01.csv
+2027-01-01 07:07:32,336 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:08:02,683 INFO 10 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 07:08:32,199 INFO 13 trains in feed, 5 new rows -> positions_2027-01-01.csv
+2027-01-01 07:09:03,121 INFO 13 trains in feed, 8 new rows -> positions_2027-01-01.csv
+2027-01-01 07:09:32,855 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:10:03,127 INFO 13 trains in feed, 13 new rows -> positions_2027-01-01.csv
+2027-01-01 07:10:32,232 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:11:02,845 INFO 15 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 07:11:32,632 INFO 14 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 07:12:04,269 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 07:12:32,373 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:13:03,096 INFO 15 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 07:13:32,215 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:14:02,762 INFO 10 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 07:14:33,074 INFO 14 trains in feed, 5 new rows -> positions_2027-01-01.csv
+2027-01-01 07:15:04,721 INFO 14 trains in feed, 9 new rows -> positions_2027-01-01.csv
+2027-01-01 07:15:33,024 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:16:03,730 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 07:16:32,272 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:17:02,229 INFO 16 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 07:17:32,185 INFO 15 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 07:18:03,201 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 07:18:32,374 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:19:02,637 INFO 16 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 07:19:32,257 INFO 15 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 07:20:04,614 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 07:20:33,148 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:21:04,013 INFO 16 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 07:21:32,474 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:22:04,198 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 07:22:32,202 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:23:02,874 INFO 16 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 07:23:32,215 INFO 16 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 07:24:03,647 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 07:24:32,586 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:25:04,326 INFO 17 trains in feed, 11 new rows -> positions_2027-01-01.csv
+2027-01-01 07:25:35,170 INFO 11 trains in feed, 11 new rows -> positions_2027-01-01.csv
+2027-01-01 07:26:03,727 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:26:33,323 INFO 17 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 07:27:02,489 INFO 18 trains in feed, 12 new rows -> positions_2027-01-01.csv
+2027-01-01 07:27:34,823 INFO 12 trains in feed, 12 new rows -> positions_2027-01-01.csv
+2027-01-01 07:28:05,386 INFO 18 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 07:28:34,625 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:29:06,095 INFO 18 trains in feed, 12 new rows -> positions_2027-01-01.csv
+2027-01-01 07:29:33,549 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:30:10,686 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 07:30:37,511 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:31:02,845 INFO 19 trains in feed, 13 new rows -> positions_2027-01-01.csv
+2027-01-01 07:31:32,426 INFO 17 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 07:32:02,289 INFO 12 trains in feed, 12 new rows -> positions_2027-01-01.csv
+2027-01-01 07:32:32,280 INFO 18 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 07:33:03,457 INFO 16 trains in feed, 10 new rows -> positions_2027-01-01.csv
+2027-01-01 07:33:33,337 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:34:03,758 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 07:34:32,903 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:35:04,317 INFO 17 trains in feed, 11 new rows -> positions_2027-01-01.csv
+2027-01-01 07:35:32,323 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:36:02,367 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 07:36:32,370 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:37:02,313 INFO 20 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 07:37:32,224 INFO 19 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 07:38:02,346 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 07:38:32,247 INFO 19 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 07:39:03,351 INFO 20 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 07:39:32,205 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:40:02,404 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 07:40:32,445 INFO 21 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 07:41:02,242 INFO 21 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 07:41:32,223 INFO 21 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 07:42:02,246 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 07:42:32,279 INFO 22 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 07:43:03,495 INFO 21 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 07:43:32,365 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:44:05,430 INFO 18 trains in feed, 18 new rows -> positions_2027-01-01.csv
+2027-01-01 07:44:32,728 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:45:05,471 INFO 18 trains in feed, 12 new rows -> positions_2027-01-01.csv
+2027-01-01 07:45:35,746 INFO 12 trains in feed, 12 new rows -> positions_2027-01-01.csv
+2027-01-01 07:46:04,620 INFO 18 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 07:46:32,486 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:47:02,703 INFO 21 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 07:47:32,247 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:48:06,150 INFO 20 trains in feed, 20 new rows -> positions_2027-01-01.csv
+2027-01-01 07:48:32,244 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:49:02,280 INFO 21 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 07:49:32,216 INFO 21 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 07:50:03,178 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 07:50:32,277 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:51:03,452 INFO 20 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 07:51:36,879 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 07:52:07,684 INFO 21 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 07:52:36,098 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:53:06,559 INFO 21 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 07:53:33,222 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:54:05,132 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 07:54:33,714 INFO 21 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 07:55:03,832 INFO 21 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 07:55:35,076 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:56:04,638 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 07:56:32,959 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:57:03,300 INFO 20 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 07:57:32,252 INFO Feed unchanged since last poll, skipped
+2027-01-01 07:58:02,247 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 07:58:32,218 INFO 20 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 07:59:02,271 INFO 18 trains in feed, 12 new rows -> positions_2027-01-01.csv
+2027-01-01 07:59:32,443 INFO 18 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:00:10,769 INFO 20 trains in feed, 20 new rows -> positions_2027-01-01.csv
+2027-01-01 08:00:36,368 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:01:02,469 INFO 22 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 08:01:33,786 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 08:02:02,505 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:02:32,749 INFO 21 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 08:03:03,421 INFO 20 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 08:03:32,265 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:04:03,873 INFO 22 trains in feed, 22 new rows -> positions_2027-01-01.csv
+2027-01-01 08:04:32,293 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:05:03,272 INFO 22 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 08:05:34,667 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:06:03,348 INFO 22 trains in feed, 22 new rows -> positions_2027-01-01.csv
+2027-01-01 08:06:32,372 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:07:02,793 INFO 21 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 08:07:32,458 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:08:03,770 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 08:08:32,394 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:09:03,435 INFO 22 trains in feed, 22 new rows -> positions_2027-01-01.csv
+2027-01-01 08:09:32,684 INFO 22 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:10:03,486 INFO 20 trains in feed, 20 new rows -> positions_2027-01-01.csv
+2027-01-01 08:10:32,271 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:11:02,800 INFO 21 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 08:11:34,360 INFO 12 trains in feed, 12 new rows -> positions_2027-01-01.csv
+2027-01-01 08:12:04,769 INFO 18 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 08:12:32,225 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:13:04,731 INFO 18 trains in feed, 12 new rows -> positions_2027-01-01.csv
+2027-01-01 08:13:33,822 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 08:14:02,412 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:14:35,028 INFO 14 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:15:09,143 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 08:15:33,430 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:16:09,687 INFO 11 trains in feed, 11 new rows -> positions_2027-01-01.csv
+2027-01-01 08:16:36,506 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:17:05,498 INFO 18 trains in feed, 18 new rows -> positions_2027-01-01.csv
+2027-01-01 08:17:32,219 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:18:03,121 INFO 13 trains in feed, 13 new rows -> positions_2027-01-01.csv
+2027-01-01 08:18:32,337 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:19:04,212 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 08:19:32,200 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:20:04,463 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 08:20:33,773 INFO 20 trains in feed, 20 new rows -> positions_2027-01-01.csv
+2027-01-01 08:21:02,987 INFO 20 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:21:33,024 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:22:03,828 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 08:22:32,308 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:23:02,326 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 08:23:32,323 INFO 17 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:24:02,703 INFO 11 trains in feed, 11 new rows -> positions_2027-01-01.csv
+2027-01-01 08:24:32,254 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:25:04,175 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 08:25:32,501 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:26:03,662 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 08:26:32,437 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:27:02,382 INFO 20 trains in feed, 20 new rows -> positions_2027-01-01.csv
+2027-01-01 08:27:32,356 INFO 20 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:28:02,771 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 08:28:32,205 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:29:03,454 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 08:29:32,250 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:30:08,710 INFO 13 trains in feed, 13 new rows -> positions_2027-01-01.csv
+2027-01-01 08:30:36,987 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:31:05,395 INFO 20 trains in feed, 20 new rows -> positions_2027-01-01.csv
+2027-01-01 08:31:33,616 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:32:03,721 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 08:32:32,558 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:33:02,985 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 08:33:32,757 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:34:03,138 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 08:34:32,236 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:35:02,403 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 08:35:33,345 INFO 21 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:36:02,266 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 08:36:32,234 INFO 14 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:37:02,770 INFO 20 trains in feed, 20 new rows -> positions_2027-01-01.csv
+2027-01-01 08:37:32,462 INFO 20 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:38:09,930 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 08:38:34,039 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:39:06,182 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 08:39:36,255 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 08:40:03,414 INFO 16 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:40:32,591 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:41:02,750 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 08:41:32,232 INFO 20 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:42:02,215 INFO 21 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 08:42:32,199 INFO 16 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:43:06,264 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 08:43:33,624 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:44:05,062 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 08:44:32,211 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:45:03,215 INFO 20 trains in feed, 20 new rows -> positions_2027-01-01.csv
+2027-01-01 08:45:32,699 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:46:03,180 INFO 13 trains in feed, 13 new rows -> positions_2027-01-01.csv
+2027-01-01 08:46:32,204 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:47:03,725 INFO 18 trains in feed, 18 new rows -> positions_2027-01-01.csv
+2027-01-01 08:47:32,306 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:48:03,708 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 08:48:32,202 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:49:02,262 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 08:49:32,544 INFO 19 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:50:03,896 INFO 13 trains in feed, 13 new rows -> positions_2027-01-01.csv
+2027-01-01 08:50:32,451 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:51:02,239 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 08:51:32,276 INFO 18 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:52:02,227 INFO 19 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 08:52:32,236 INFO 14 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:53:02,239 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 08:53:32,248 INFO 18 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:54:03,486 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 08:54:32,221 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:55:03,056 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 08:55:32,273 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:56:02,636 INFO 0 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:56:32,894 INFO Feed unchanged since last poll, skipped
+2027-01-01 08:57:02,275 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 08:57:32,297 INFO 17 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:58:02,227 INFO 5 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:58:32,549 INFO 0 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 08:59:02,726 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 08:59:32,273 INFO 19 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:00:09,652 INFO 1 trains in feed, 1 new rows -> positions_2027-01-01.csv
+2027-01-01 09:00:37,727 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:01:12,405 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 09:01:33,924 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:02:03,752 INFO 1 trains in feed, 1 new rows -> positions_2027-01-01.csv
+2027-01-01 09:02:32,632 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:03:03,105 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 09:03:32,319 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:04:04,156 INFO 0 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:04:33,294 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:05:03,514 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 09:05:33,580 INFO 18 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:06:02,285 INFO 5 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:06:32,801 INFO 0 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:07:03,781 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 09:07:35,267 INFO 17 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:08:10,106 INFO 0 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:08:35,391 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:09:08,822 INFO 18 trains in feed, 18 new rows -> positions_2027-01-01.csv
+2027-01-01 09:09:32,253 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:10:06,131 INFO 0 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:10:32,836 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:11:02,293 INFO 20 trains in feed, 20 new rows -> positions_2027-01-01.csv
+2027-01-01 09:11:32,262 INFO 20 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:12:04,991 INFO 0 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:12:32,452 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:13:03,146 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 09:13:32,468 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:14:02,210 INFO 6 trains in feed, 1 new rows -> positions_2027-01-01.csv
+2027-01-01 09:14:32,213 INFO 1 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:15:03,476 INFO 18 trains in feed, 18 new rows -> positions_2027-01-01.csv
+2027-01-01 09:15:32,685 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:16:03,034 INFO 1 trains in feed, 1 new rows -> positions_2027-01-01.csv
+2027-01-01 09:16:32,725 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:17:02,223 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 09:17:32,228 INFO 17 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:18:04,065 INFO 0 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:18:32,493 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:19:02,740 INFO 18 trains in feed, 18 new rows -> positions_2027-01-01.csv
+2027-01-01 09:19:32,212 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:20:02,856 INFO 5 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:20:32,298 INFO 0 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:21:03,240 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 09:21:32,436 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:22:04,185 INFO 0 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:22:32,440 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:23:02,416 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 09:23:32,669 INFO 21 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:24:03,528 INFO 0 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:24:32,534 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:25:05,890 INFO 20 trains in feed, 20 new rows -> positions_2027-01-01.csv
+2027-01-01 09:25:33,472 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:26:04,100 INFO 0 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:26:32,271 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:27:02,776 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 09:27:32,239 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:28:02,739 INFO 1 trains in feed, 1 new rows -> positions_2027-01-01.csv
+2027-01-01 09:28:32,369 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:29:03,618 INFO 20 trains in feed, 20 new rows -> positions_2027-01-01.csv
+2027-01-01 09:29:34,528 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:30:10,810 INFO 2 trains in feed, 2 new rows -> positions_2027-01-01.csv
+2027-01-01 09:30:37,583 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:31:06,743 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 09:31:38,364 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:32:03,482 INFO 9 trains in feed, 3 new rows -> positions_2027-01-01.csv
+2027-01-01 09:32:33,014 INFO 3 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:33:03,912 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 09:33:32,335 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:34:02,632 INFO 9 trains in feed, 3 new rows -> positions_2027-01-01.csv
+2027-01-01 09:34:32,397 INFO 3 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:35:03,623 INFO 18 trains in feed, 18 new rows -> positions_2027-01-01.csv
+2027-01-01 09:35:36,693 INFO 9 trains in feed, 3 new rows -> positions_2027-01-01.csv
+2027-01-01 09:36:07,736 INFO 3 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:36:33,477 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:37:06,546 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 09:37:32,242 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:38:03,014 INFO 4 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 09:38:33,336 INFO 18 trains in feed, 18 new rows -> positions_2027-01-01.csv
+2027-01-01 09:39:02,271 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:39:32,350 INFO 18 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:40:03,330 INFO 4 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 09:40:33,365 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:41:02,298 INFO 18 trains in feed, 18 new rows -> positions_2027-01-01.csv
+2027-01-01 09:41:32,249 INFO 17 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:42:03,566 INFO 5 trains in feed, 5 new rows -> positions_2027-01-01.csv
+2027-01-01 09:42:32,288 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:43:03,381 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 09:43:32,791 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:44:02,324 INFO 11 trains in feed, 5 new rows -> positions_2027-01-01.csv
+2027-01-01 09:44:32,562 INFO 5 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:45:03,804 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 09:45:32,324 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:46:04,140 INFO 6 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 09:46:32,324 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:47:03,783 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 09:47:32,224 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:48:03,021 INFO 8 trains in feed, 8 new rows -> positions_2027-01-01.csv
+2027-01-01 09:48:32,267 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:49:03,147 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 09:49:32,498 INFO 14 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:50:03,770 INFO 7 trains in feed, 7 new rows -> positions_2027-01-01.csv
+2027-01-01 09:50:32,477 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:51:02,611 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 09:51:32,276 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:52:03,004 INFO 6 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 09:52:33,041 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:53:04,911 INFO 12 trains in feed, 12 new rows -> positions_2027-01-01.csv
+2027-01-01 09:53:33,056 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:54:02,316 INFO 10 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 09:54:32,317 INFO 6 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:55:02,849 INFO 13 trains in feed, 13 new rows -> positions_2027-01-01.csv
+2027-01-01 09:55:35,446 INFO 9 trains in feed, 5 new rows -> positions_2027-01-01.csv
+2027-01-01 09:56:02,655 INFO 5 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:56:33,165 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:57:03,462 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 09:57:32,514 INFO Feed unchanged since last poll, skipped
+2027-01-01 09:58:02,318 INFO 9 trains in feed, 5 new rows -> positions_2027-01-01.csv
+2027-01-01 09:58:32,282 INFO 5 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 09:59:04,623 INFO 13 trains in feed, 13 new rows -> positions_2027-01-01.csv
+2027-01-01 09:59:34,471 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:00:16,735 INFO 3 trains in feed, 3 new rows -> positions_2027-01-01.csv
+2027-01-01 10:00:47,882 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:01:18,193 INFO 13 trains in feed, 13 new rows -> positions_2027-01-01.csv
+2027-01-01 10:01:42,085 INFO 9 trains in feed, 5 new rows -> positions_2027-01-01.csv
+2027-01-01 10:02:13,253 INFO 4 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:02:36,190 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:03:05,095 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 10:03:32,426 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:04:02,293 INFO 8 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 10:04:33,704 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 10:05:04,141 INFO 14 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:05:32,898 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:06:03,106 INFO 4 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 10:06:32,232 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:07:03,291 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 10:07:32,676 INFO 14 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:08:03,669 INFO 4 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 10:08:32,247 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:09:03,118 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 10:09:32,279 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:10:03,895 INFO 3 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:10:32,968 INFO 0 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:11:02,323 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 10:11:32,401 INFO 20 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:12:02,523 INFO 3 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:12:32,459 INFO 0 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:13:02,248 INFO 20 trains in feed, 20 new rows -> positions_2027-01-01.csv
+2027-01-01 10:13:32,678 INFO 19 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:14:02,345 INFO 3 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:14:32,328 INFO 0 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:15:05,577 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 10:15:32,268 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:16:04,585 INFO 3 trains in feed, 3 new rows -> positions_2027-01-01.csv
+2027-01-01 10:16:32,470 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:17:03,558 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 10:17:32,396 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:18:02,366 INFO 7 trains in feed, 3 new rows -> positions_2027-01-01.csv
+2027-01-01 10:18:33,083 INFO 3 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:19:03,397 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 10:19:33,240 INFO 8 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 10:20:05,386 INFO 4 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:20:36,307 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:21:03,519 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 10:21:32,377 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:22:02,581 INFO 8 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 10:22:32,927 INFO 4 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:23:06,087 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 10:23:33,240 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:24:02,874 INFO 8 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 10:24:32,288 INFO 4 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:25:03,859 INFO 18 trains in feed, 18 new rows -> positions_2027-01-01.csv
+2027-01-01 10:25:32,742 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:26:02,814 INFO 4 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 10:26:33,228 INFO 18 trains in feed, 18 new rows -> positions_2027-01-01.csv
+2027-01-01 10:27:02,403 INFO 18 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:27:32,300 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:28:02,375 INFO 8 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 10:28:32,338 INFO 4 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:29:02,820 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 10:29:32,270 INFO 16 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:30:06,127 INFO 4 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 10:30:32,584 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:31:04,859 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 10:31:33,091 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:32:03,130 INFO 3 trains in feed, 3 new rows -> positions_2027-01-01.csv
+2027-01-01 10:32:32,535 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:33:02,264 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 10:33:32,436 INFO 16 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:34:02,261 INFO 7 trains in feed, 3 new rows -> positions_2027-01-01.csv
+2027-01-01 10:34:32,256 INFO 3 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:35:03,678 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 10:35:32,261 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:36:02,279 INFO 4 trains in feed, 3 new rows -> positions_2027-01-01.csv
+2027-01-01 10:36:33,751 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 10:37:03,419 INFO 18 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 10:37:33,356 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:38:02,879 INFO 6 trains in feed, 2 new rows -> positions_2027-01-01.csv
+2027-01-01 10:38:32,455 INFO 6 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:39:03,442 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 10:39:32,276 INFO 18 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 10:40:04,752 INFO 4 trains in feed, 3 new rows -> positions_2027-01-01.csv
+2027-01-01 10:40:35,787 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 10:41:02,422 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:41:35,638 INFO 6 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 10:42:03,809 INFO 6 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:42:35,496 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 10:43:06,897 INFO 21 trains in feed, 6 new rows -> positions_2027-01-01.csv
+2027-01-01 10:43:33,416 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:44:06,662 INFO 2 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:44:32,774 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:45:07,932 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 10:45:35,619 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:46:05,973 INFO 5 trains in feed, 1 new rows -> positions_2027-01-01.csv
+2027-01-01 10:46:39,779 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 10:47:08,580 INFO 17 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 10:47:35,264 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:48:03,999 INFO 5 trains in feed, 1 new rows -> positions_2027-01-01.csv
+2027-01-01 10:48:32,241 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:49:02,554 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 10:49:32,402 INFO 19 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 10:50:03,021 INFO 5 trains in feed, 1 new rows -> positions_2027-01-01.csv
+2027-01-01 10:50:32,232 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:51:04,480 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 10:51:34,021 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:52:02,528 INFO 5 trains in feed, 1 new rows -> positions_2027-01-01.csv
+2027-01-01 10:52:32,298 INFO 5 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:53:02,276 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 10:53:32,275 INFO 19 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 10:54:02,288 INFO 7 trains in feed, 3 new rows -> positions_2027-01-01.csv
+2027-01-01 10:54:32,304 INFO 7 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:55:02,556 INFO 14 trains in feed, 14 new rows -> positions_2027-01-01.csv
+2027-01-01 10:55:32,258 INFO 18 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 10:56:02,327 INFO 7 trains in feed, 3 new rows -> positions_2027-01-01.csv
+2027-01-01 10:56:32,263 INFO 6 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 10:57:02,940 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 10:57:32,336 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:58:02,728 INFO 6 trains in feed, 2 new rows -> positions_2027-01-01.csv
+2027-01-01 10:58:32,367 INFO Feed unchanged since last poll, skipped
+2027-01-01 10:59:03,674 INFO 15 trains in feed, 15 new rows -> positions_2027-01-01.csv
+2027-01-01 10:59:32,984 INFO 18 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 11:00:05,336 INFO 6 trains in feed, 2 new rows -> positions_2027-01-01.csv
+2027-01-01 11:00:37,956 INFO 5 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 11:01:08,666 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 11:01:34,715 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:02:08,431 INFO 6 trains in feed, 2 new rows -> positions_2027-01-01.csv
+2027-01-01 11:02:36,337 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:03:07,576 INFO 20 trains in feed, 20 new rows -> positions_2027-01-01.csv
+2027-01-01 11:03:35,584 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:04:03,814 INFO 6 trains in feed, 2 new rows -> positions_2027-01-01.csv
+2027-01-01 11:04:32,314 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:05:05,710 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 11:05:32,955 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:06:03,820 INFO 7 trains in feed, 3 new rows -> positions_2027-01-01.csv
+2027-01-01 11:06:32,447 INFO 6 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 11:07:03,924 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 11:07:32,910 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:08:03,748 INFO 8 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 11:08:32,284 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:09:07,913 INFO 20 trains in feed, 20 new rows -> positions_2027-01-01.csv
+2027-01-01 11:09:34,280 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:10:06,338 INFO 8 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 11:10:38,929 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 11:11:04,059 INFO 21 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 11:11:34,625 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:12:02,992 INFO 8 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 11:12:32,333 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:13:02,681 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 11:13:32,831 INFO 19 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 11:14:03,256 INFO 8 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 11:14:32,552 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:15:06,886 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 11:15:32,330 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:16:02,377 INFO 6 trains in feed, 2 new rows -> positions_2027-01-01.csv
+2027-01-01 11:16:32,283 INFO 6 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 11:17:02,297 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 11:17:32,403 INFO 19 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 11:18:03,119 INFO 7 trains in feed, 3 new rows -> positions_2027-01-01.csv
+2027-01-01 11:18:32,679 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:19:03,379 INFO 20 trains in feed, 20 new rows -> positions_2027-01-01.csv
+2027-01-01 11:19:34,937 INFO 6 trains in feed, 2 new rows -> positions_2027-01-01.csv
+2027-01-01 11:20:04,618 INFO 6 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 11:20:32,522 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:21:03,183 INFO 22 trains in feed, 22 new rows -> positions_2027-01-01.csv
+2027-01-01 11:21:32,311 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:22:02,322 INFO 7 trains in feed, 3 new rows -> positions_2027-01-01.csv
+2027-01-01 11:22:32,289 INFO 7 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 11:23:07,229 INFO 20 trains in feed, 20 new rows -> positions_2027-01-01.csv
+2027-01-01 11:23:34,988 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:24:03,355 INFO 7 trains in feed, 3 new rows -> positions_2027-01-01.csv
+2027-01-01 11:24:33,271 INFO 7 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 11:25:03,893 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 11:25:32,618 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:26:02,902 INFO 9 trains in feed, 5 new rows -> positions_2027-01-01.csv
+2027-01-01 11:26:33,662 INFO 9 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 11:27:02,538 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 11:27:32,334 INFO 17 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 11:28:02,627 INFO 9 trains in feed, 5 new rows -> positions_2027-01-01.csv
+2027-01-01 11:28:32,377 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:29:02,858 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 11:29:34,332 INFO 8 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 11:30:05,674 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:30:33,075 INFO 7 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 11:31:02,322 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 11:31:33,479 INFO 8 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 11:32:02,424 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:32:32,282 INFO 8 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 11:33:02,605 INFO 16 trains in feed, 16 new rows -> positions_2027-01-01.csv
+2027-01-01 11:33:35,266 INFO 7 trains in feed, 7 new rows -> positions_2027-01-01.csv
+2027-01-01 11:34:04,540 INFO 7 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 11:34:33,765 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:35:03,989 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 11:35:32,286 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:36:02,898 INFO 6 trains in feed, 2 new rows -> positions_2027-01-01.csv
+2027-01-01 11:36:36,235 INFO 17 trains in feed, 17 new rows -> positions_2027-01-01.csv
+2027-01-01 11:37:05,570 INFO 20 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 11:37:32,312 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:38:02,792 INFO 6 trains in feed, 2 new rows -> positions_2027-01-01.csv
+2027-01-01 11:38:32,251 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:39:03,052 INFO 18 trains in feed, 18 new rows -> positions_2027-01-01.csv
+2027-01-01 11:39:32,283 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:40:05,475 INFO 6 trains in feed, 2 new rows -> positions_2027-01-01.csv
+2027-01-01 11:40:33,253 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:41:03,460 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 11:41:32,299 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:42:03,500 INFO 6 trains in feed, 2 new rows -> positions_2027-01-01.csv
+2027-01-01 11:42:32,509 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:43:02,395 INFO 18 trains in feed, 18 new rows -> positions_2027-01-01.csv
+2027-01-01 11:43:32,884 INFO 21 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 11:44:02,959 INFO 6 trains in feed, 2 new rows -> positions_2027-01-01.csv
+2027-01-01 11:44:32,720 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:45:05,521 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 11:45:32,527 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:46:04,301 INFO 6 trains in feed, 2 new rows -> positions_2027-01-01.csv
+2027-01-01 11:46:34,927 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:47:06,702 INFO 21 trains in feed, 21 new rows -> positions_2027-01-01.csv
+2027-01-01 11:47:38,999 INFO 7 trains in feed, 2 new rows -> positions_2027-01-01.csv
+2027-01-01 11:48:07,908 INFO 7 trains in feed, 0 new rows -> positions_2027-01-01.csv
+2027-01-01 11:48:37,420 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:49:07,347 INFO 22 trains in feed, 22 new rows -> positions_2027-01-01.csv
+2027-01-01 11:49:38,696 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:50:06,829 INFO 7 trains in feed, 2 new rows -> positions_2027-01-01.csv
+2027-01-01 11:50:34,044 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:51:05,744 INFO 19 trains in feed, 19 new rows -> positions_2027-01-01.csv
+2027-01-01 11:51:33,019 INFO 21 trains in feed, 5 new rows -> positions_2027-01-01.csv
+2027-01-01 11:52:03,697 INFO 6 trains in feed, 1 new rows -> positions_2027-01-01.csv
+2027-01-01 11:52:43,093 INFO 18 trains in feed, 18 new rows -> positions_2027-01-01.csv
+2027-01-01 11:53:14,757 INFO 20 trains in feed, 4 new rows -> positions_2027-01-01.csv
+2027-01-01 11:53:37,967 INFO Feed unchanged since last poll, skipped
+2027-01-01 11:54:01,783 INFO Stopped.
